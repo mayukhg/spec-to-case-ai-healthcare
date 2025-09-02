@@ -1,0 +1,192 @@
+{
+  "FDA_21_CFR_820": {
+    "820.30": {
+      "title": "Design Controls",
+      "description": "Design controls must be established and maintained for each device type",
+      "severity": "critical",
+      "category": "Design Controls",
+      "applicableTo": ["functional", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "design_controls",
+        "required": true
+      }
+    },
+    "820.70": {
+      "title": "Production and Process Controls",
+      "description": "Production and process controls must be established and maintained",
+      "severity": "critical",
+      "category": "Production Controls",
+      "applicableTo": ["functional", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "production_controls",
+        "required": true
+      }
+    },
+    "820.80": {
+      "title": "Receiving, In-Process, and Finished Device Acceptance",
+      "description": "Acceptance activities must be established and maintained",
+      "severity": "high",
+      "category": "Acceptance Activities",
+      "applicableTo": ["functional", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "acceptance_activities",
+        "required": true
+      }
+    }
+  },
+  "IEC_62304": {
+    "5.1.1": {
+      "title": "Software Safety Classification",
+      "description": "Software must be classified according to safety risk",
+      "severity": "critical",
+      "category": "Safety Classification",
+      "applicableTo": ["functional", "compliance"],
+      "validationLogic": {
+        "type": "enum",
+        "field": "safety_class",
+        "values": ["A", "B", "C"]
+      }
+    },
+    "5.2.1": {
+      "title": "Software Development Process",
+      "description": "Software development process must be established",
+      "severity": "critical",
+      "category": "Development Process",
+      "applicableTo": ["functional", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "development_process",
+        "required": true
+      }
+    },
+    "5.3.1": {
+      "title": "Software Risk Management",
+      "description": "Software risk management process must be established",
+      "severity": "high",
+      "category": "Risk Management",
+      "applicableTo": ["functional", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "risk_management",
+        "required": true
+      }
+    }
+  },
+  "ISO_13485": {
+    "7.3.1": {
+      "title": "Design and Development Planning",
+      "description": "Design and development activities must be planned",
+      "severity": "high",
+      "category": "Design Planning",
+      "applicableTo": ["functional", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "design_plan",
+        "required": true
+      }
+    },
+    "7.3.2": {
+      "title": "Design and Development Inputs",
+      "description": "Design and development inputs must be determined and documented",
+      "severity": "high",
+      "category": "Design Inputs",
+      "applicableTo": ["functional", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "design_inputs",
+        "required": true
+      }
+    },
+    "7.3.3": {
+      "title": "Design and Development Outputs",
+      "description": "Design and development outputs must meet input requirements",
+      "severity": "high",
+      "category": "Design Outputs",
+      "applicableTo": ["functional", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "design_outputs",
+        "required": true
+      }
+    }
+  },
+  "ISO_27001": {
+    "A.9.1": {
+      "title": "Access Control Policy",
+      "description": "Access control policies must be defined and implemented",
+      "severity": "high",
+      "category": "Security",
+      "applicableTo": ["security"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "access_control",
+        "required": true
+      }
+    },
+    "A.9.2": {
+      "title": "User Access Management",
+      "description": "User access management procedures must be established",
+      "severity": "high",
+      "category": "Security",
+      "applicableTo": ["security"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "user_access_management",
+        "required": true
+      }
+    },
+    "A.10.1": {
+      "title": "Cryptographic Controls",
+      "description": "Cryptographic controls must be implemented",
+      "severity": "medium",
+      "category": "Security",
+      "applicableTo": ["security"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "cryptographic_controls",
+        "required": true
+      }
+    }
+  },
+  "GDPR": {
+    "Art.25": {
+      "title": "Data Protection by Design",
+      "description": "Data protection must be built into systems by design",
+      "severity": "high",
+      "category": "Data Protection",
+      "applicableTo": ["security", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "privacy_by_design",
+        "required": true
+      }
+    },
+    "Art.32": {
+      "title": "Security of Processing",
+      "description": "Appropriate technical and organizational measures must be implemented",
+      "severity": "high",
+      "category": "Data Protection",
+      "applicableTo": ["security", "compliance"],
+      "validationLogic": {
+        "type": "presence",
+        "field": "security_measures",
+        "required": true
+      }
+    },
+    "Art.35": {
+      "title": "Data Protection Impact Assessment",
+      "description": "DPIA must be carried out for high-risk processing",
+      "severity": "medium",
+      "category": "Data Protection",
+      "applicableTo": ["security", "compliance"],
+      "validationLogic": {
+        "type": "conditional",
+        "field": "dpia_required",
+        "condition": "high_risk_processing"
+      }
+    }
+  }
+}
