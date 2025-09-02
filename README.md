@@ -40,6 +40,8 @@ Spec-to-Case AI transforms the time-intensive, manual process of creating test c
 
 ## 🏗 Architecture
 
+> 📊 **[View Detailed Architecture Diagrams](docs/architecture-diagram.md)** - Complete system architecture with visual diagrams
+
 ### Frontend (React + TypeScript)
 - **Modern Stack**: React 18, TypeScript, Vite, Tailwind CSS
 - **UI Components**: shadcn/ui for professional design
